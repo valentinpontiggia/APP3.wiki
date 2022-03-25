@@ -9,4 +9,6 @@ Welcome to the APP3 wiki!
 ## 25/03
 
 * We worked on the arduino code : the temperature we can read on the terminal isn't relevant and vary really fast.
+* We have after some modifications a temperature more or less acceptable but we have like 3 degrees of difference with the real temperature. Quentin is now working on the equation of the temperature trying to fix this problem.
+* Valentin started to code the web page on HTML/CSS. We will have to understand how to collect our temperature data from arduino to put it on the website.
 

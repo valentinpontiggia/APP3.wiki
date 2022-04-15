@@ -15,4 +15,9 @@ Welcome to the APP3 wiki!
 ## 01/04
 
 * We successed to fix the temperature problem on the arduino code and this is now very accurate
-* We met some problems : the arduino password to configure it had been changed and we didn't arrive to 
+* We met some problems : the arduino password to configure it had been changed and we didn't arrive to access into arduino configuration
+* Valentin's computer took some water and got down. This has slowed us down for the continuation of the project.
+
+## 15/04
+
+* After some problems for Valentin to log in into school's computer (no network connection) 

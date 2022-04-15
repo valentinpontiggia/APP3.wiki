@@ -20,4 +20,8 @@ Welcome to the APP3 wiki!
 
 ## 15/04
 
-* After some problems for Valentin to log in into school's computer (no network connection) 
+* After some problems for Valentin to log in into school's computer (no network connection) we stayed blocked facing a new issue : the port of the arduino wasn't recognized by the computer.
+* This problem lasted all the session whereas it didn't occur the last times and we hope it won't block us the next session.
+* We read the documentation to create the bridge and started thinking how to implement it but we couldn't do it efficiently because of the equipment issue.
+* To conclude this session, we weren't very efficient and unfortunately without the electronical equipment we can't really progress at home.
+This session made us more motivated to go further for the following sessions.

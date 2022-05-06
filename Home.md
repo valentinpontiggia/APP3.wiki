@@ -25,3 +25,10 @@ Welcome to the APP3 wiki!
 * We read the documentation to create the bridge and started thinking how to implement it but we couldn't do it efficiently because of the equipment issue.
 * To conclude this session, we weren't very efficient and unfortunately without the electronical equipment we can't really progress at home.
 This session made us more motivated to go further for the following sessions.
+
+## 06/05
+
+* This session was more efficient because we understood all the steps we needed to do to go further in our project.
+* We also fix the problems with the port of the arduino which wasn't recognized.
+* We started to implement the bridge and to try it with the arduino Yun wifi.
+* Now if we success to do all the steps written in the "Notice_arduino_yun" doc the only thing left to do will be to get our data from the thermistance and see it on the computer.

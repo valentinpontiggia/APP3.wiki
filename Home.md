@@ -32,3 +32,16 @@ This session made us more motivated to go further for the following sessions.
 * We also fix the problems with the port of the arduino which wasn't recognized.
 * We started to implement the bridge and to try it with the arduino Yun wifi.
 * Now if we success to do all the steps written in the "Notice_arduino_yun" doc the only thing left to do will be to get our data from the thermistance and see it on the computer.
+
+## 07/05
+
+* Analog input  
+http://myArduinoYun.local/arduino/analog/2 : analogRead(2);
+
+* We succeed to implement the Bridge and we wrote the Arduino code to manage to get our Temperature printed on a Internet webpage.
+
+Trouver la température : http://arduino.local/arduino/analog/0
+
+* Our only issue is that the code doesn't success to upload and then the temperature can't be updated in real time.
+
+* Reprendre le code de analogCommand avec "if command == "analog" lancer boucle pour afficher la température.

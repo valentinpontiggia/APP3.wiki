@@ -38,10 +38,17 @@ Cette session nous a rendus plus motivés pour avancer encore plus les prochaine
 * Analog input  
 http://myArduinoYun.local/arduino/analog/2 : analogRead(2);
 
-* Nous avos réussi à implémenter le Bridge et nous avons écrit notre code Arduino pour essayer d'avoir notre température écrite sur notre page Internet.
+* Nous avons réussi à implémenter le Bridge et nous avons écrit notre code Arduino pour essayer d'avoir notre température écrite sur notre page Internet.
 
 Trouver la température : http://arduino.local/arduino/analog/0
 
 * Notre dernier problème est que le code ne s'upload pas and donc la température ne peut pas être lue en temps réel.
 
 * Reprendre le code de analogCommand avec "if command == "analog" lancer boucle pour afficher la température.
+
+## 23/05
+
+* Commandes différentes pour effectuer les requêtes Arduino : http://arduino.local/sketch_apr15a/   ou    
+* Si jamais ça détecte pas en WiFi : réinitialiser la carte en branchant en Ethernet et en appuyant 1min sur le bouton WLAN reset.
+* Les cartes Arduino de l'école ne fonctionnent pas (pas détectables en Wifi)
+* Si jamais ça upload pas : changer d'ordi.
